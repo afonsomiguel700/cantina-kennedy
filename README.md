@@ -4,7 +4,7 @@ Site para fazer pedidos de lanches da cantina.
 
 🌐 **Site no ar:** https://afonsomiguel700.github.io/cantina-kennedy/
 
-🔑 **Senha do administrador de hoje (25/12/2026):** `Cantina@25122026Kennedy!`
+🔑 **Senha do administrador de hoje (26/12/2026):** `Cantina@26122026Kennedy!`
 
 > Essa linha é atualizada automaticamente todo dia pelo GitHub Actions.
 
